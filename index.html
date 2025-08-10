@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>YouReality+ Limit Partner Phase I｜打造 AI 時代的複合式娛樂內容</title>
+  <meta name="description" content="YouReality+：實境+（Reality Plus）與以投代廣，打造新世代複合式娛樂內容。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    :root{--bg:#F8F5F2;--text:#3D352E;--accent:#A8763E;--secondary:#EAE5E1}
+    body{font-family:'Noto Sans TC',system-ui,-apple-system,Segoe UI,Roboto,'PingFang TC','Heiti TC',sans-serif;background:var(--bg);color:var(--text)}
+    .text-accent{color:var(--accent)} .bg-accent{background:var(--accent)} .bg-secondary{background:var(--secondary)}
+    .nav-link{transition:color .2s} .nav-link:hover{color:var(--accent)}
+    .tab-btn{transition:all .2s} .tab-btn.active{background:var(--accent);color:var(--bg)}
+    .card{transition:transform .25s,box-shadow .25s} .card:hover{transform:translateY(-6px);box-shadow:0 14px 28px -14px rgba(0,0,0,.25)}
+    .hero-grad{background:radial-gradient(1200px 600px at 20% 20%,rgba(168,118,62,.25),transparent),linear-gradient(180deg,#332a23 0%,#4a3e35 55%,#2a241f 100%)}
+  </style>
+</head>
+<body class="antialiased">
+  <!-- NAV -->
+  <header id="navbar" class="bg-[var(--bg)]/85 backdrop-blur sticky top-0 z-50 transition-[box-shadow] duration-300">
+    <nav class="container mx-auto px-6 py-3 flex justify-between items-center">
+      <a href="#hero" class="text-2xl font-bold text-accent">YouReality+</a>
+      <div class="hidden md:flex items-center gap-8">
+        <a class="nav-link" href="#opportunity">市場契機</a>
+        <a class="nav-link" href="#solution">我們的方案</a>
+        <a class="nav-link" href="#advantages">核心優勢</a>
+        <a class="nav-link" href="#portfolio">投資組合</a>
+        <a class="nav-link" href="#offer">募資資訊</a>
+      </div>
+      <a href="#offer" class="hidden md:inline-flex bg-accent text-white px-4 py-2 rounded-lg hover:opacity-90">成為合夥人</a>
+      <button id="mobile-menu-btn" class="md:hidden text-2xl" aria-label="開啟選單">☰</button>
+    </nav>
+    <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+      <a class="block py-2 nav-link" href="#opportunity">市場契機</a>
+      <a class="block py-2 nav-link" href="#solution">我們的方案</a>
+      <a class="block py-2 nav-link" href="#advantages">核心優勢</a>
+      <a class="block py-2 nav-link" href="#portfolio">投資組合</a>
+      <a class="block py-2 nav-link" href="#offer">募資資訊</a>
+      <a href="#offer" class="mt-3 block text-center bg-accent text-white px-4 py-2 rounded-lg hover:opacity-90">成為合夥人</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero" class="hero-grad text-white">
+    <div class="container mx-auto px-6 py-16 md:py-28">
+      <h1 class="text-4xl md:text-6xl font-extrabold leading-tight drop-shadow">
+        YouReality+ Limit Partner Phase I
+      </h1>
+      <p class="mt-4 text-lg md:text-2xl max-w-3xl opacity-95">
+        打造 AI 時代的 <span class="font-bold">複合式娛樂內容</span> · 敘事性捲動的一頁式募資簡報網站
+      </p>
+      <div class="mt-6 flex flex-col sm:flex-row gap-3">
+        <a href="#offer" class="bg-white text-accent font-bold px-6 py-3 rounded-lg hover:bg-gray-200">我要成為合夥人</a>
+        <a href="#portfolio" class="bg-accent text-white font-bold px-6 py-3 rounded-lg hover:opacity-90">查看投資組合</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- OPPORTUNITY -->
+  <section id="opportunity" class="py-16 md:py-24 bg-secondary">
+    <div class="container mx-auto px-6">
+      <div class="grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <h2 class="text-3xl md:text-4xl font-bold mb-3">市場契機：娛樂的黃金交叉</h2>
+          <p class="text-gray-700 leading-relaxed">
+            根據 PwC《2025 全球娛樂暨媒體業展望報告》的分析，消費者直接支出與廣告市場規模已產生黃金交叉，宣告
+            <strong>串流廣告化（AVOD）</strong> 與 <strong>內容廣告化</strong> 的新時代。實境類型內容爆炸性成長，真實、無腳本的互動更能驅動社群傳播。
+          </p>
+          <a class="inline-block mt-4 text-accent underline" href="https://www.pwc.com/gx/en/issues/business-model-reinvention/outlook/insights-and-perspectives.html" target="_blank" rel="noopener">參考來源：PwC Outlook</a>
+        </div>
+        <div>
+          <div class="h-64 sm:h-72 md:h-80 relative">
+            <canvas id="marketChart"></canvas>
+          </div>
+          <p class="text-center mt-2 text-sm text-gray-600">示意：AVOD 與訂閱型收入近年走勢（非精確數據）</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOLUTION -->
+  <section id="solution" class="py-16 md:py-24">
+    <div class="container mx-auto px-6">
+      <div class="text-center max-w-3xl mx-auto">
+        <h2 class="text-3xl md:text-4xl font-bold mb-3">我們的解決方案：YouReality+</h2>
+        <p class="text-gray-700">核心概念「實境+ (Reality Plus)」，開創「以投代廣」模式：用投資的方式，立即鎖定品牌曝光，同時分享內容 IP 的長尾收益。</p>
+      </div>
+      <div class="max-w-5xl mx-auto mt-10 p-8 bg-white rounded-xl shadow">
+        <h3 class="text-xl md:text-2xl font-bold text-
